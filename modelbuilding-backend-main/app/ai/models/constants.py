@@ -1,0 +1,23 @@
+KNN = "KNN"
+SVM = "SVM"
+LOGISTIC_REG = "Logistic Regression"
+LINEAR_REG = "Linear Regression"
+NEURAL_NETWORK = "Neural Network"
+RANDOM_FOREST = "Random Forest"
+MODEL_TYPE_CHOICES = (
+    (KNN, KNN),
+    (SVM, SVM),
+    (LOGISTIC_REG, LOGISTIC_REG),
+    (LINEAR_REG, LINEAR_REG),
+    (NEURAL_NETWORK, NEURAL_NETWORK),
+    (RANDOM_FOREST, RANDOM_FOREST),
+)
+
+PLAYER = 'Player'
+HEURISTIC = 'Heuristic'
+MODEL = 'Model'
+PLAYER_TYPE_CHOICES = [
+    (PLAYER, PLAYER),
+    (HEURISTIC, HEURISTIC),
+    (MODEL, MODEL),
+]
